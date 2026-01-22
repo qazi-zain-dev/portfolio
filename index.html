@@ -1,0 +1,1210 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Alex Morgan | Full Stack Developer</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-pattern">
+    <!-- Floating background elements -->
+    <div class="floating-element w-64 h-64 -top-20 -left-20 opacity-30"></div>
+    <div
+      class="floating-element w-96 h-96 -bottom-40 -right-40 opacity-20"
+    ></div>
+    <div class="floating-element w-80 h-80 top-1/3 right-1/4 opacity-15"></div>
+
+    <!-- Header & Navigation -->
+    <header class="sticky top-0 z-50 glass-card border-b border-gray-100">
+      <div class="container mx-auto px-4 py-4">
+        <div class="flex justify-between items-center">
+          <div class="flex items-center">
+            <div
+              class="w-10 h-10 bg-gradient-to-br from-indigo-500 to-cyan-500 rounded-lg flex items-center justify-center mr-3 shadow-lg animate-float"
+            >
+              <span class="text-white font-bold text-xl">AM</span>
+            </div>
+            <h1 class="text-xl font-bold text-slate-800">Qazi Zain</h1>
+          </div>
+
+          <!-- Desktop Navigation -->
+          <nav class="hidden md:flex space-x-8">
+            <a
+              href="#home"
+              class="nav-link text-slate-600 hover:text-indigo-600 font-medium"
+              >Home</a
+            >
+            <a
+              href="#about"
+              class="nav-link text-slate-600 hover:text-indigo-600 font-medium"
+              >About</a
+            >
+            <a
+              href="#skills"
+              class="nav-link text-slate-600 hover:text-indigo-600 font-medium"
+              >Skills</a
+            >
+            <a
+              href="#projects"
+              class="nav-link text-slate-600 hover:text-indigo-600 font-medium"
+              >Projects</a
+            >
+            <a
+              href="#contact"
+              class="nav-link text-slate-600 hover:text-indigo-600 font-medium"
+              >Contact</a
+            >
+          </nav>
+
+          <!-- Mobile Menu Button -->
+          <button id="mobile-menu-button" class="md:hidden text-slate-700">
+            <i class="fas fa-bars text-xl"></i>
+          </button>
+        </div>
+
+        <!-- Mobile Navigation -->
+        <div id="mobile-menu" class="mobile-menu md:hidden mt-4">
+          <div class="flex flex-col space-y-4 pb-4">
+            <a
+              href="#home"
+              class="text-slate-600 hover:text-indigo-600 font-medium py-2 transition-all duration-300 hover:pl-4 hover:bg-indigo-50 rounded-lg"
+              >Home</a
+            >
+            <a
+              href="#about"
+              class="text-slate-600 hover:text-indigo-600 font-medium py-2 transition-all duration-300 hover:pl-4 hover:bg-indigo-50 rounded-lg"
+              >About</a
+            >
+            <a
+              href="#skills"
+              class="text-slate-600 hover:text-indigo-600 font-medium py-2 transition-all duration-300 hover:pl-4 hover:bg-indigo-50 rounded-lg"
+              >Skills</a
+            >
+            <a
+              href="#projects"
+              class="text-slate-600 hover:text-indigo-600 font-medium py-2 transition-all duration-300 hover:pl-4 hover:bg-indigo-50 rounded-lg"
+              >Projects</a
+            >
+            <a
+              href="#contact"
+              class="text-slate-600 hover:text-indigo-600 font-medium py-2 transition-all duration-300 hover:pl-4 hover:bg-indigo-50 rounded-lg"
+              >Contact</a
+            >
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-gradient py-16 md:py-24">
+      <div class="container mx-auto px-4 relative z-10">
+        <div class="flex flex-col md:flex-row items-center justify-between">
+          <div class="md:w-1/2 mb-12 md:mb-0 animate-slide-left">
+            <p class="text-4xl md:text-5xl font-bold text-slate-900 mb-4">
+              Senior PHP Laravel
+              <span
+                class="text-transparent bg-clip-text bg-gradient-to-r from-indigo-600 to-cyan-500"
+                >Developer</span
+              >
+            </p>
+            <p class="text-xl text-slate-700 mb-8">
+              I build modern, scalable web applications with clean code and
+              exceptional user experiences.
+            </p>
+            <div class="flex space-x-4">
+              <a href="#projects" class="btn-primary inline-block">
+                <span class="relative z-10">View Projects</span>
+              </a>
+              <a
+                href="#contact"
+                class="border-2 border-indigo-600 text-indigo-600 px-8 py-3 rounded-xl font-medium hover:bg-indigo-50 transition-all duration-300 hover:shadow-lg hover:-translate-y-1"
+              >
+                Contact Me
+              </a>
+            </div>
+            <div class="flex space-x-6 mt-12">
+              <a
+                href="https://github.com/qazi-zain-dev"
+                target="_blank"
+                class="social-icon w-12 h-12 bg-white rounded-full flex items-center justify-center text-slate-700 shadow-lg"
+              >
+                <i class="fab fa-github text-xl"></i>
+              </a>
+              <a
+                href="https://www.linkedin.com/in/qazi-zain/"
+                target="_blank"
+                class="social-icon w-12 h-12 bg-white rounded-full flex items-center justify-center text-slate-700 shadow-lg"
+              >
+                <i class="fab fa-linkedin text-xl"></i>
+              </a>
+            </div>
+          </div>
+          <div class="md:w-2/5 animate-slide-right">
+            <div class="relative">
+              <div
+                class="w-64 h-64 md:w-80 md:h-80 bg-gradient-to-br from-indigo-500 to-cyan-500 rounded-full mx-auto overflow-hidden shadow-2xl animate-float"
+              >
+                <img
+                  class="mt-0.2"
+                  src="images/profile.jpeg"
+                  alt="Zain Qazi"
+                  class="w-full h-full object-cover"
+                />
+              </div>
+              <div
+                class="absolute -bottom-4 -right-4 bg-white p-6 rounded-2xl shadow-xl glass-card transition-all duration-300 hover:scale-105"
+              >
+                <div class="text-center">
+                  <p class="text-sm text-slate-500 mb-1">
+                    Currently working at
+                  </p>
+                  <p class="font-bold text-slate-800 text-lg">
+                    KK IT-Solutions
+                  </p>
+                  <div class="mt-2 flex justify-center">
+                    <div
+                      class="w-2 h-2 bg-green-500 rounded-full animate-pulse"
+                    ></div>
+                    <span class="text-xs text-green-600 ml-1"
+                      >Available for freelance</span
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-16 section-bg">
+      <div class="container mx-auto px-4">
+        <h2 class="text-3xl font-bold text-center mb-12 animate-fade-up">
+          About Me
+        </h2>
+        <div class="max-w-3xl mx-auto">
+          <div
+            class="bg-white/80 backdrop-blur-sm p-8 rounded-2xl shadow-xl glass-card transition-all duration-500 hover:shadow-2xl"
+          >
+            <!-- <span class="font-bold text-indigo-600">5+ years</span> -->
+            <p class="text-slate-700 text-lg mb-6">
+              I am a passionate PHP Laravel Developer with over 5+ years of
+              experience in building secure, scalable, and high-performance web
+              applications. I specialize in backend development using Laravel,
+              designing RESTful APIs, managing databases, and developing clean,
+              maintainable systems for real-world business needs.
+            </p>
+            <p class="text-slate-700 text-lg mb-6">
+              I have worked on multiple production-level projects including
+              multi-vendor systems, dashboards, order management platforms, CRM
+              systems, and API-based applications. I focus on writing clean
+              code, following best practices, and delivering reliable solutions
+              that scale.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-12">
+            <div
+              class="bg-white border border-slate-200 rounded-2xl p-6 shadow-lg text-center transition-all duration-500 hover:shadow-xl hover:-translate-y-2 hover:border-indigo-300 hover:scale-[1.03] glass-card"
+            >
+              <div
+                class="text-indigo-600 text-3xl mb-4 transform transition-transform duration-500 hover:scale-110 icon-hover"
+              >
+                <i class="fas fa-code"></i>
+              </div>
+              <h3 class="text-xl font-bold mb-2">Frontend Development</h3>
+              <p class="text-slate-600">
+                Creating responsive, interactive UIs with HTML, CSS,
+                JavaScript(ES6+), Vue.js Blade, JQuery and modern CSS frameworks.
+              </p>
+            </div>
+            <div
+              class="bg-white border border-slate-200 rounded-2xl p-6 shadow-lg text-center transition-all duration-500 hover:shadow-xl hover:-translate-y-2 hover:border-indigo-300 hover:scale-[1.03] glass-card"
+            >
+              <div
+                class="text-indigo-600 text-3xl mb-4 transform transition-transform duration-500 hover:scale-110 icon-hover"
+              >
+                <i class="fas fa-server"></i>
+              </div>
+              <h3 class="text-xl font-bold mb-2">Backend Development</h3>
+              <p class="text-slate-600">
+                Building REST APIs, with PHP(7+/8+), Laravel(9/10/11), AJAX and
+                databases with MySQL, and PostgreSQL.
+              </p>
+            </div>
+            <div
+              class="bg-white border border-slate-200 rounded-2xl p-6 shadow-lg text-center transition-all duration-500 hover:shadow-xl hover:-translate-y-2 hover:border-indigo-300 hover:scale-[1.03] glass-card"
+            >
+              <div
+                class="text-indigo-600 text-3xl mb-4 transform transition-transform duration-500 hover:scale-110 icon-hover"
+              >
+                <i class="fas fa-cloud"></i>
+              </div>
+              <h3 class="text-xl font-bold mb-2">DevOps & Cloud</h3>
+              <p class="text-slate-600">
+                Deploying and managing applications on Docker, GitHub Actions,
+                Linux Server Management, CI/CD Pipelines, Laravel Deployment,
+                Queue Management, and Redis.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-16">
+      <div class="container mx-auto px-4">
+        <h2 class="text-3xl font-bold text-center mb-12 animate-fade-up">
+          Technical Skills
+        </h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-12 max-w-5xl mx-auto">
+          <!-- Frontend Skills -->
+          <div class="animate-fade-up">
+            <h3 class="text-xl font-bold mb-6 flex items-center">
+              <i class="fas fa-laptop-code text-indigo-600 mr-3 text-2xl"></i>
+              Frontend Technologies
+            </h3>
+            <div class="space-y-6">
+              <div>
+                <div class="flex justify-between mb-2">
+                  <span class="font-medium text-slate-800">JavaSCRIPT</span>
+                  <span class="font-medium text-indigo-600">95%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-level" data-level="95"></div>
+                </div>
+              </div>
+              <div>
+                <div class="flex justify-between mb-2">
+                  <span class="font-medium text-slate-800">Blade Template</span>
+                  <span class="font-medium text-indigo-600">100%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-level" data-level="100"></div>
+                </div>
+              </div>
+              <div>
+                <div class="flex justify-between mb-2">
+                  <span class="font-medium text-slate-800">Vue.js</span>
+                  <span class="font-medium text-indigo-600">50%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-level" data-level="50"></div>
+                </div>
+              </div>
+              <div>
+                <div class="flex justify-between mb-2">
+                  <span class="font-medium text-slate-800">Tailwind CSS</span>
+                  <span class="font-medium text-indigo-600">90%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-level" data-level="90"></div>
+                </div>
+              </div>
+              <div>
+                <div class="flex justify-between mb-2">
+                  <span class="font-medium text-slate-800">Bootstrap</span>
+                  <span class="font-medium text-indigo-600">90%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-level" data-level="90"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Backend Skills -->
+          <div class="animate-fade-up" style="animation-delay: 0.2s">
+            <h3 class="text-xl font-bold mb-6 flex items-center">
+              <i class="fas fa-server text-indigo-600 mr-3 text-2xl"></i>
+              Backend & Databases
+            </h3>
+            <div class="space-y-6">
+              <div>
+                <div class="flex justify-between mb-2">
+                  <span class="font-medium text-slate-800">PHP</span>
+                  <span class="font-medium text-indigo-600">90%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-level" data-level="90"></div>
+                </div>
+              </div>
+              <div>
+                <div class="flex justify-between mb-2">
+                  <span class="font-medium text-slate-800">Laravel</span>
+                  <span class="font-medium text-indigo-600">95%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-level" data-level="95"></div>
+                </div>
+              </div>
+              <div>
+                <div class="flex justify-between mb-2">
+                  <span class="font-medium text-slate-800">MySQL</span>
+                  <span class="font-medium text-indigo-600">95%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-level" data-level="95"></div>
+                </div>
+              </div>
+              <div>
+                <div class="flex justify-between mb-2">
+                  <span class="font-medium text-slate-800">AJAX</span>
+                  <span class="font-medium text-indigo-600">95%</span>
+                </div>
+                <div class="skill-bar"> 
+                  <div class="skill-level" data-level="95"></div>
+                </div>
+              </div>
+              <div>
+                <div class="flex justify-between mb-2">
+                  <span class="font-medium text-slate-800">PostgreSQL</span>
+                  <span class="font-medium text-indigo-600">85%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-level" data-level="85"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Other Skills -->
+        <div
+          class="mt-16 max-w-3xl mx-auto animate-fade-up"
+          style="animation-delay: 0.4s"
+        >
+          <h3 class="text-xl font-bold mb-8 text-center">Tools & Platforms</h3>
+          <div class="flex flex-wrap justify-center gap-4">
+            <div
+              class="bg-white px-6 py-3 rounded-xl shadow-md border border-slate-200 transition-all duration-300 hover:shadow-lg hover:-translate-y-2 hover:border-indigo-300 tech-tag"
+            >
+              <span class="font-medium text-slate-800">AWS</span>
+            </div>
+            <div
+              class="bg-white px-6 py-3 rounded-xl shadow-md border border-slate-200 transition-all duration-300 hover:shadow-lg hover:-translate-y-2 hover:border-indigo-300 tech-tag"
+            >
+              <span class="font-medium text-slate-800">Bitbucket</span>
+            </div>
+            <div
+              class="bg-white px-6 py-3 rounded-xl shadow-md border border-slate-200 transition-all duration-300 hover:shadow-lg hover:-translate-y-2 hover:border-indigo-300 tech-tag"
+            >
+              <span class="font-medium text-slate-800">GitHub & GitLab</span>
+            </div>
+            <div
+              class="bg-white px-6 py-3 rounded-xl shadow-md border border-slate-200 transition-all duration-300 hover:shadow-lg hover:-translate-y-2 hover:border-indigo-300 tech-tag"
+            >
+              <span class="font-medium text-slate-800">Jira</span>
+            </div>
+            <div
+              class="bg-white px-6 py-3 rounded-xl shadow-md border border-slate-200 transition-all duration-300 hover:shadow-lg hover:-translate-y-2 hover:border-indigo-300 tech-tag"
+            >
+              <span class="font-medium text-slate-800">VS Code</span>
+            </div>
+            <div
+              class="bg-white px-6 py-3 rounded-xl shadow-md border border-slate-200 transition-all duration-300 hover:shadow-lg hover:-translate-y-2 hover:border-indigo-300 tech-tag"
+            >
+              <span class="font-medium text-slate-800">Postman</span>
+            </div>
+            <div
+              class="bg-white px-6 py-3 rounded-xl shadow-md border border-slate-200 transition-all duration-300 hover:shadow-lg hover:-translate-y-2 hover:border-indigo-300 tech-tag"
+            >
+              <span class="font-medium text-slate-800">Teams</span>
+            </div>
+            <div
+              class="bg-white px-6 py-3 rounded-xl shadow-md border border-slate-200 transition-all duration-300 hover:shadow-lg hover:-translate-y-2 hover:border-indigo-300 tech-tag"
+            >
+              <span class="font-medium text-slate-800">Trello</span>
+            </div>
+            <div
+              class="bg-white px-6 py-3 rounded-xl shadow-md border border-slate-200 transition-all duration-300 hover:shadow-lg hover:-translate-y-2 hover:border-indigo-300 tech-tag"
+            >
+              <span class="font-medium text-slate-800">Slack</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-16 section-bg">
+      <div class="container mx-auto px-4">
+        <h2 class="text-3xl font-bold text-center mb-4 animate-fade-up">
+          Featured Projects
+        </h2>
+        <p
+          class="text-slate-600 text-center mb-12 max-w-2xl mx-auto animate-fade-up"
+        >
+          Here are some of my recent projects showcasing my full-stack
+          development skills.
+        </p>
+
+        <!-- Big Projects  -->
+        <h3
+          class="text-2xl font-bold mb-8 border-l-4 border-indigo-600 pl-4 animate-fade-up"
+        >
+          Major Projects
+        </h3>
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-16">
+          <!-- Project 1 -->
+          <div class="project-card hidden bg-white border border-slate-200">
+            <div class="h-56 overflow-hidden">
+              <img
+                class= "mt-1"
+                src="images/multivendor.jpeg"
+                alt="E-Commerce Platform"
+                class="w-full h-full object-cover transition-transform duration-700 hover:scale-110"
+              />
+            </div>
+            <div class="p-6">
+              <h4 class="text-xl font-bold mb-2">
+                Multi Vendor eCommerce System
+              </h4>
+              <p class="text-slate-600 mb-4">
+                A complete e-commerce solution with Multi-user Management,
+                Dropshiping and Order Management, Inventory and Warehouse
+                Management, E-Commerce Integrations, Shipping Management,
+                Payment Integration, and Business Tools.
+              </p>
+              <div class="flex flex-wrap gap-2 mb-6">
+                <span
+                  class="bg-indigo-100 text-indigo-800 text-sm px-3 py-1 rounded-full transition-all duration-300 hover:scale-105 tech-tag"
+                  >PHP</span
+                >
+                <span
+                  class="bg-indigo-100 text-indigo-800 text-sm px-3 py-1 rounded-full transition-all duration-300 hover:scale-105 tech-tag"
+                  >Laravel</span
+                >
+                <span
+                  class="bg-indigo-100 text-indigo-800 text-sm px-3 py-1 rounded-full transition-all duration-300 hover:scale-105 tech-tag"
+                  >Laravel Breeze</span
+                >
+                <span
+                  class="bg-indigo-100 text-indigo-800 text-sm px-3 py-1 rounded-full transition-all duration-300 hover:scale-105 tech-tag"
+                  >MySQL</span
+                >
+                <span
+                  class="bg-indigo-100 text-indigo-800 text-sm px-3 py-1 rounded-full transition-all duration-300 hover:scale-105 tech-tag"
+                  >Restfull APIs</span
+                >
+                <span
+                  class="bg-indigo-100 text-indigo-800 text-sm px-3 py-1 rounded-full transition-all duration-300 hover:scale-105 tech-tag"
+                  >Blade Templates</span
+                >
+                <span
+                  class="bg-indigo-100 text-indigo-800 text-sm px-3 py-1 rounded-full transition-all duration-300 hover:scale-105 tech-tag"
+                  >JavaScript</span
+                >
+                <span
+                  class="bg-indigo-100 text-indigo-800 text-sm px-3 py-1 rounded-full transition-all duration-300 hover:scale-105 tech-tag"
+                  >Bootstrap</span
+                >
+              </div>
+              <div class="flex space-x-4">
+                <a
+                  href="https://github.com/qazi-zain-dev/multi-vendor-ecommerce-system"
+                  target="_blank"
+                  class="flex items-center text-slate-700 hover:text-indigo-600 transition-all duration-300 hover:translate-x-1"
+                >
+                  <i class="fab fa-github mr-2"></i>
+                  <span>Code</span>
+                </a>
+                <!-- <a
+                  href="https://live-demo.com"
+                  target="_blank"
+                  class="flex items-center text-slate-700 hover:text-indigo-600 transition-all duration-300 hover:translate-x-1"
+                >
+                  <i class="fas fa-external-link-alt mr-2"></i>
+                  <span>Live Demo</span>
+                </a> -->
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 2 -->
+          <div class="project-card hidden bg-white border border-slate-200">
+            <div class="h-56 overflow-hidden">
+              <img
+              class= "mt-0.2"
+                src="images/B2B.jpeg"
+                alt="Task Management App"
+                class="w-full h-full object-cover transition-transform duration-700 hover:scale-110"
+              />
+            </div>
+            <div class="p-6">
+              <h4 class="text-xl font-bold mb-2">TradeFlow B2B Platform</h4>
+              <p class="text-slate-600 mb-4">
+                TradeFlow is a comprehensive B2B marketplace platform designed
+                to connect wholesalers, retailers, and logistics providers. It
+                facilitates seamless trade operations, warehouse management,
+                inventory tracking, and business networking.
+              </p>
+              <div class="flex flex-wrap gap-2 mb-6">
+                <span
+                  class="bg-indigo-100 text-indigo-800 text-sm px-3 py-1 rounded-full transition-all duration-300 hover:scale-105 tech-tag"
+                  >PHP</span
+                >
+                <span
+                  class="bg-indigo-100 text-indigo-800 text-sm px-3 py-1 rounded-full transition-all duration-300 hover:scale-105 tech-tag"
+                  >Laravel</span
+                >
+                <span
+                  class="bg-indigo-100 text-indigo-800 text-sm px-3 py-1 rounded-full transition-all duration-300 hover:scale-105 tech-tag"
+                  >RESTful APIs</span
+                >
+                <span
+                  class="bg-indigo-100 text-indigo-800 text-sm px-3 py-1 rounded-full transition-all duration-300 hover:scale-105 tech-tag"
+                  >Jetstream</span
+                >
+                <span
+                  class="bg-indigo-100 text-indigo-800 text-sm px-3 py-1 rounded-full transition-all duration-300 hover:scale-105 tech-tag"
+                  >Sanctum</span
+                >
+                <span
+                  class="bg-indigo-100 text-indigo-800 text-sm px-3 py-1 rounded-full transition-all duration-300 hover:scale-105 tech-tag"
+                  >Livewire</span
+                >
+                <span
+                  class="bg-indigo-100 text-indigo-800 text-sm px-3 py-1 rounded-full transition-all duration-300 hover:scale-105 tech-tag"
+                  >JavaScript</span
+                >
+                <span
+                  class="bg-indigo-100 text-indigo-800 text-sm px-3 py-1 rounded-full transition-all duration-300 hover:scale-105 tech-tag"
+                  >Tailwind CSS</span
+                >
+                <span
+                  class="bg-indigo-100 text-indigo-800 text-sm px-3 py-1 rounded-full transition-all duration-300 hover:scale-105 tech-tag"
+                  >MySQL</span
+                >
+              </div>
+              <div class="flex space-x-4">
+                <a
+                  href="https://github.com/qazi-zain-dev/TradeFlow-B2B-"
+                  target="_blank"
+                  class="flex items-center text-slate-700 hover:text-indigo-600 transition-all duration-300 hover:translate-x-1"
+                >
+                  <i class="fab fa-github mr-2"></i>
+                  <span>Code</span>
+                </a>
+                <!-- <a
+                  href="https://live-demo.com"
+                  target="_blank"
+                  class="flex items-center text-slate-700 hover:text-indigo-600 transition-all duration-300 hover:translate-x-1"
+                >
+                  <i class="fas fa-external-link-alt mr-2"></i>
+                  <span>Live Demo</span>
+                </a> -->
+              </div>
+            </div>
+          </div>
+          <!-- Project 3 -->
+          <div class="project-card hidden bg-white border border-slate-200">
+            <div class="h-56 overflow-hidden">
+              <img
+              class= "mt-0.2"
+                src="images/tm.jpeg"
+                alt="Task Management App"
+                class="w-full h-full object-cover transition-transform duration-700 hover:scale-110"
+              />
+            </div>
+            <div class="p-6">
+              <h4 class="text-xl font-bold mb-2">
+                Transport Management System
+              </h4>
+              <p class="text-slate-600 mb-4">
+                A comprehensive Transport Management System (TMS) designed for
+                freight forwarding companies, logistics providers, and transport
+                businesses to manage their daily operations efficiently.
+              </p>
+              <div class="flex flex-wrap gap-2 mb-6">
+                <span
+                  class="bg-indigo-100 text-indigo-800 text-sm px-3 py-1 rounded-full transition-all duration-300 hover:scale-105 tech-tag"
+                  >PHP</span
+                >
+                <span
+                  class="bg-indigo-100 text-indigo-800 text-sm px-3 py-1 rounded-full transition-all duration-300 hover:scale-105 tech-tag"
+                  >Laravel</span
+                >
+                <span
+                  class="bg-indigo-100 text-indigo-800 text-sm px-3 py-1 rounded-full transition-all duration-300 hover:scale-105 tech-tag"
+                  >RESTfull</span
+                >
+                <span
+                  class="bg-indigo-100 text-indigo-800 text-sm px-3 py-1 rounded-full transition-all duration-300 hover:scale-105 tech-tag"
+                  >MySQL</span
+                >
+                <span
+                  class="bg-indigo-100 text-indigo-800 text-sm px-3 py-1 rounded-full transition-all duration-300 hover:scale-105 tech-tag"
+                  >Blade Templates</span
+                >
+                <span
+                  class="bg-indigo-100 text-indigo-800 text-sm px-3 py-1 rounded-full transition-all duration-300 hover:scale-105 tech-tag"
+                  >JavaScript</span
+                >
+                <span
+                  class="bg-indigo-100 text-indigo-800 text-sm px-3 py-1 rounded-full transition-all duration-300 hover:scale-105 tech-tag"
+                  >Tailwind CSS</span
+                >
+                <span
+                  class="bg-indigo-100 text-indigo-800 text-sm px-3 py-1 rounded-full transition-all duration-300 hover:scale-105 tech-tag"
+                  >Bootstrap</span
+                >
+              </div>
+              <div class="flex space-x-4">
+                <a
+                  href="https://github.com/qazi-zain-dev/transport-management-system"
+                  target="_blank"
+                  class="flex items-center text-slate-700 hover:text-indigo-600 transition-all duration-300 hover:translate-x-1"
+                >
+                  <i class="fab fa-github mr-2"></i>
+                  <span>Code</span>
+                </a>
+                <!-- <a
+                  href="https://live-demo.com"
+                  target="_blank"
+                  class="flex items-center text-slate-700 hover:text-indigo-600 transition-all duration-300 hover:translate-x-1"
+                >
+                  <i class="fas fa-external-link-alt mr-2"></i>
+                  <span>Live Demo</span>
+                </a> -->
+              </div>
+            </div>
+          </div>
+          <!-- Project 4 -->
+          <div class="project-card hidden bg-white border border-slate-200">
+            <div class="h-56 overflow-hidden">
+              <img
+              class= "mt-0.2"
+                src="images/sp.jpeg"
+                alt="Task Management App"
+                class="w-full h-full object-cover transition-transform duration-700 hover:scale-110"
+              />
+            </div>
+            <div class="p-6">
+              <h4 class="text-xl font-bold mb-2">Subscription Based SaaS</h4>
+              <p class="text-slate-600 mb-4">
+                A comprehensive Performance Management and Risk Management SaaS
+                Platform designed for government departments and public sector
+                organizations. This subscription-based platform enables
+                organizations to create logic models, manage programs, track
+                strategic outcomes, and implement performance measurement
+                strategies.
+              </p>
+              <div class="flex flex-wrap gap-2 mb-6">
+                <span
+                  class="bg-indigo-100 text-indigo-800 text-sm px-3 py-1 rounded-full transition-all duration-300 hover:scale-105 tech-tag"
+                  >PHP</span
+                >
+                <span
+                  class="bg-indigo-100 text-indigo-800 text-sm px-3 py-1 rounded-full transition-all duration-300 hover:scale-105 tech-tag"
+                  >Laravel</span
+                >
+                <span
+                  class="bg-indigo-100 text-indigo-800 text-sm px-3 py-1 rounded-full transition-all duration-300 hover:scale-105 tech-tag"
+                  >MySQL</span
+                >
+                <span
+                  class="bg-indigo-100 text-indigo-800 text-sm px-3 py-1 rounded-full transition-all duration-300 hover:scale-105 tech-tag"
+                  >SCSS</span
+                >
+                <span
+                  class="bg-indigo-100 text-indigo-800 text-sm px-3 py-1 rounded-full transition-all duration-300 hover:scale-105 tech-tag"
+                  >JavaSCRIPT</span
+                >
+                <span
+                  class="bg-indigo-100 text-indigo-800 text-sm px-3 py-1 rounded-full transition-all duration-300 hover:scale-105 tech-tag"
+                  >Bootstrap</span
+                >
+              </div>
+              <div class="flex space-x-4">
+                <a
+                  href="https://github.com/qazi-zain-dev/subscription-based-saas"
+                  target="_blank"
+                  class="flex items-center text-slate-700 hover:text-indigo-600 transition-all duration-300 hover:translate-x-1"
+                >
+                  <i class="fab fa-github mr-2"></i>
+                  <span>Code</span>
+                </a>
+                <!-- <a
+                  href="https://live-demo.com"
+                  target="_blank"
+                  class="flex items-center text-slate-700 hover:text-indigo-600 transition-all duration-300 hover:translate-x-1"
+                >
+                  <i class="fas fa-external-link-alt mr-2"></i>
+                  <span>Live Demo</span>
+                </a> -->
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Small Projects -->
+        <h3
+          class="text-2xl font-bold mb-8 border-l-4 border-indigo-600 pl-4 animate-fade-up"
+          style="animation-delay: 0.2s"
+        >
+          Other Projects
+        </h3>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- Small Project 1 -->
+          <div
+            class="project-card hidden bg-white border border-slate-200 transition-all duration-500 hover:shadow-xl hover:-translate-y-2 hover:border-indigo-300 group"
+          >
+            <div class="p-6">
+              <div
+                class="w-12 h-12 bg-gradient-to-br from-indigo-100 to-cyan-100 rounded-xl flex items-center justify-center mb-4 transition-all duration-500 group-hover:scale-110 group-hover:bg-gradient-to-br group-hover:from-indigo-200 group-hover:to-cyan-200"
+              >
+                <i
+                  class="fas fa-briefcase text-indigo-600 text-xl transition-transform duration-500 group-hover:scale-125"
+                ></i>
+              </div>
+              <h4
+                class="text-xl font-bold mb-2 group-hover:text-indigo-700 transition-colors duration-500"
+              >
+                BizFlow Manager
+              </h4>
+              <p class="text-slate-600 mb-4">
+                A comprehensive Management System designed for efficient
+                business operations. This platform enables organizations to
+                manage:
+              </p>
+              <ul
+                class="ml-4 mb-4 font-bold text-slate-600 list-disc marker:text-indigo-600"
+              >
+                <li>Workers</li>
+                <li>Services</li>
+                <li>Companies</li>
+                <li>Ledgers</li>
+                <li>Stakeholders</li>
+              </ul>
+              <div class="flex flex-wrap gap-2 mb-6">
+                <span
+                  class="bg-indigo-100 text-indigo-800 text-sm px-3 py-1 rounded-full transition-all duration-300 hover:scale-105 tech-tag"
+                  >PHP</span
+                >
+                <span
+                  class="bg-indigo-100 text-indigo-800 text-sm px-3 py-1 rounded-full transition-all duration-300 hover:scale-105 tech-tag"
+                  >Laravel</span
+                >
+                <span
+                  class="bg-indigo-100 text-indigo-800 text-sm px-3 py-1 rounded-full transition-all duration-300 hover:scale-105 tech-tag"
+                  >MySQL</span
+                >
+                <span
+                  class="bg-indigo-100 text-indigo-800 text-sm px-3 py-1 rounded-full transition-all duration-300 hover:scale-105 tech-tag"
+                  >Sanctum</span
+                >
+                <span
+                  class="bg-indigo-100 text-indigo-800 text-sm px-3 py-1 rounded-full transition-all duration-300 hover:scale-105 tech-tag"
+                  >Blade Templates</span
+                >
+                <span
+                  class="bg-indigo-100 text-indigo-800 text-sm px-3 py-1 rounded-full transition-all duration-300 hover:scale-105 tech-tag"
+                  >JavaSCRIPT</span
+                >
+                <span
+                  class="bg-indigo-100 text-indigo-800 text-sm px-3 py-1 rounded-full transition-all duration-300 hover:scale-105 tech-tag"
+                  >Bootstrap</span
+                >
+              </div>
+
+              <div class="flex space-x-4">
+                <a
+                  href="https://github.com/qazi-zain-dev/BizFlow-Manager"
+                  target="_blank"
+                  class="text-sm text-slate-700 hover:text-indigo-600 transition-all duration-300 hover:font-medium"
+                  >View Code</a
+                >
+                <!-- <a
+                  href="https://live-demo.com"
+                  target="_blank"
+                  class="text-sm text-slate-700 hover:text-indigo-600 transition-all duration-300 hover:font-medium"
+                  >Live Demo</a
+                > -->
+              </div>
+            </div>
+          </div>
+
+          <!-- Small Project 2 -->
+          <div
+            class="project-card hidden bg-white border border-slate-200 transition-all duration-500 hover:shadow-xl hover:-translate-y-2 hover:border-indigo-300 group"
+          >
+            <div class="p-6">
+              <div
+                class="w-12 h-12 bg-gradient-to-br from-indigo-100 to-cyan-100 rounded-xl flex items-center justify-center mb-4 transition-all duration-500 group-hover:scale-110 group-hover:bg-gradient-to-br group-hover:from-indigo-200 group-hover:to-cyan-200"
+              >
+                <i
+                  class="fas fa-chart-line text-indigo-600 text-xl transition-transform duration-500 group-hover:scale-125"
+                ></i>
+              </div>
+              <h4
+                class="text-xl font-bold mb-2 group-hover:text-indigo-700 transition-colors duration-500"
+              >
+                ProStock
+              </h4>
+              <p class="text-slate-600 mb-4">
+                A comprehensive web-based product inventory management system
+                built with Laravel 10 and PHP 8.3. This This application
+                provides a complete solution for managing product catalogs with:
+              </p>
+              <ul
+                class="ml-4 mb-4 font-bold text-slate-600 list-disc marker:text-indigo-600"
+              >
+                <li>Authentication</li>
+                <li>CRUD Operations</li>
+                <li>Advanced Filtering</li>
+                <li>Pagination</li>
+              </ul>
+              <div class="flex flex-wrap gap-2 mb-6">
+                <span
+                  class="bg-indigo-100 text-indigo-800 text-sm px-3 py-1 rounded-full transition-all duration-300 hover:scale-105 tech-tag"
+                  >PHP</span
+                >
+                <span
+                  class="bg-indigo-100 text-indigo-800 text-sm px-3 py-1 rounded-full transition-all duration-300 hover:scale-105 tech-tag"
+                  >Laravel</span
+                >
+                <span
+                  class="bg-indigo-100 text-indigo-800 text-sm px-3 py-1 rounded-full transition-all duration-300 hover:scale-105 tech-tag"
+                  >MySQL</span
+                >
+                <span
+                  class="bg-indigo-100 text-indigo-800 text-sm px-3 py-1 rounded-full transition-all duration-300 hover:scale-105 tech-tag"
+                  >RESTfull APIs</span
+                >
+                <span
+                  class="bg-indigo-100 text-indigo-800 text-sm px-3 py-1 rounded-full transition-all duration-300 hover:scale-105 tech-tag"
+                  >Blade Templates</span
+                >
+                <span
+                  class="bg-indigo-100 text-indigo-800 text-sm px-3 py-1 rounded-full transition-all duration-300 hover:scale-105 tech-tag"
+                  >Alpine JS</span
+                >
+                <span
+                  class="bg-indigo-100 text-indigo-800 text-sm px-3 py-1 rounded-full transition-all duration-300 hover:scale-105 tech-tag"
+                  >Tailwind CSS</span
+                >
+              </div>
+              <div class="flex space-x-4">
+                <a
+                  href="https://github.com/qazi-zain-dev/ProStock"
+                  target="_blank"
+                  class="text-sm text-slate-700 hover:text-indigo-600 transition-all duration-300 hover:font-medium"
+                  >View Code</a
+                >
+                <!-- <a
+                  href="https://live-demo.com"
+                  target="_blank"
+                  class="text-sm text-slate-700 hover:text-indigo-600 transition-all duration-300 hover:font-medium"
+                  >Live Demo</a
+                > -->
+              </div>
+            </div>
+          </div>
+
+          <!-- Small Project 3 -->
+          <div
+            class="project-card hidden bg-white border border-slate-200 transition-all duration-500 hover:shadow-xl hover:-translate-y-2 hover:border-indigo-300 group"
+          >
+            <div class="p-6">
+              <div
+                class="w-12 h-12 bg-gradient-to-br from-indigo-100 to-cyan-100 rounded-xl flex items-center justify-center mb-4 transition-all duration-500 group-hover:scale-110 group-hover:bg-gradient-to-br group-hover:from-indigo-200 group-hover:to-cyan-200"
+              >
+                <i
+                  class="fas fa-stream text-indigo-600 text-xl transition-transform duration-500 group-hover:scale-125"
+                ></i>
+              </div>
+              <h4
+                class="text-xl font-bold mb-2 group-hover:text-indigo-700 transition-colors duration-500"
+              >
+                Laracom RESTful APIs
+              </h4>
+              <p class="text-slate-600 mb-4">
+                Laracom.jp is a comprehensive RESTful API built with Laravel 9
+                for an interactive learning platform. It provides a complete
+                backend solution for managing:.
+              </p>
+              <ul
+                class="ml-4 mb-4 font-bold text-slate-600 list-disc marker:text-indigo-600"
+              >
+                <li>User Authenticatoin and Authorization</li>
+                <li>Educational Content</li>
+                <li>User Interactions</li>
+                <li>Quizzes</li>
+                <li>Blog Posts</li>
+              </ul>
+              <div class="flex flex-wrap gap-2 mb-6">
+                <span
+                  class="bg-indigo-100 text-indigo-800 text-sm px-3 py-1 rounded-full transition-all duration-300 hover:scale-105 tech-tag"
+                  >PHP</span
+                >
+                <span
+                  class="bg-indigo-100 text-indigo-800 text-sm px-3 py-1 rounded-full transition-all duration-300 hover:scale-105 tech-tag"
+                  >Laravel</span
+                >
+                <span
+                  class="bg-indigo-100 text-indigo-800 text-sm px-3 py-1 rounded-full transition-all duration-300 hover:scale-105 tech-tag"
+                  >Sanctum</span
+                >
+                <span
+                  class="bg-indigo-100 text-indigo-800 text-sm px-3 py-1 rounded-full transition-all duration-300 hover:scale-105 tech-tag"
+                  >Laravel Scout</span
+                >
+                <span
+                  class="bg-indigo-100 text-indigo-800 text-sm px-3 py-1 rounded-full transition-all duration-300 hover:scale-105 tech-tag"
+                  >Pusher</span
+                >
+                <span
+                  class="bg-indigo-100 text-indigo-800 text-sm px-3 py-1 rounded-full transition-all duration-300 hover:scale-105 tech-tag"
+                  >MySQL</span
+                >
+                <span
+                  class="bg-indigo-100 text-indigo-800 text-sm px-3 py-1 rounded-full transition-all duration-300 hover:scale-105 tech-tag"
+                  >LS-Swagger</span
+                >
+              </div>
+              <div class="flex space-x-4">
+                <a
+                  href="https://github.com/qazi-zain-dev/laracom.jp"
+                  target="_blank"
+                  class="text-sm text-slate-700 hover:text-indigo-600 transition-all duration-300 hover:font-medium"
+                  >View Code</a
+                >
+                <!-- <a
+                  href="https://live-demo.com"
+                  target="_blank"
+                  class="text-sm text-slate-700 hover:text-indigo-600 transition-all duration-300 hover:font-medium"
+                  >Live Demo</a
+                > -->
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16">
+      <div class="container mx-auto px-4">
+        <h2 class="text-3xl font-bold text-center mb-4 animate-fade-up">
+          Get In Touch
+        </h2>
+        <p
+          class="text-slate-600 text-center mb-12 max-w-2xl mx-auto animate-fade-up"
+        >
+          Have a project in mind or want to discuss a potential collaboration?
+          Feel free to reach out!
+        </p>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 max-w-6xl mx-auto">
+          <!-- Contact Form -->
+          <div
+            class="bg-white p-8 rounded-2xl shadow-xl glass-card transition-all duration-500 hover:shadow-2xl animate-fade-up"
+          >
+            <h3 class="text-2xl font-bold mb-6">Send me a message</h3>
+            <form id="contact-form">
+              <div class="mb-6">
+                <label class="block text-slate-700 mb-2 font-medium"
+                  >Full Name</label
+                >
+                <input
+                  type="text"
+                  name="name"
+                  class="contact-input w-full"
+                  placeholder="John Doe"
+                  required
+                />
+              </div>
+
+              <div class="mb-6">
+                <label class="block text-slate-700 mb-2 font-medium"
+                  >Email Address</label
+                >
+                <input
+                  type="email"
+                  name="email"
+                  class="contact-input w-full"
+                  placeholder="john@example.com"
+                  required
+                />
+              </div>
+
+              <div class="mb-6">
+                <label class="block text-slate-700 mb-2 font-medium"
+                  >Subject</label
+                >
+                <input
+                  type="text"
+                  name="subject"
+                  class="contact-input w-full"
+                  placeholder="Project Inquiry"
+                  required
+                />
+              </div>
+
+              <div class="mb-6">
+                <label class="block text-slate-700 mb-2 font-medium"
+                  >Message</label
+                >
+                <textarea
+                  name="message"
+                  rows="5"
+                  class="contact-input w-full"
+                  placeholder="Tell me about your project..."
+                  required
+                ></textarea>
+              </div>
+
+              <button type="submit" class="btn-primary w-full">
+                <i class="fas fa-paper-plane mr-2"></i>
+                Send Message
+              </button>
+            </form>
+
+            <div id="form-message" class="mt-4 text-center hidden"></div>
+          </div>
+
+          <!-- Contact Information -->
+          <div class="animate-fade-up" style="animation-delay: 0.2s">
+            <div
+              class="bg-white p-8 rounded-2xl shadow-xl glass-card transition-all duration-500 hover:shadow-2xl mb-8"
+            >
+              <h3 class="text-2xl font-bold mb-6">Contact Information</h3>
+              <div class="space-y-6">
+                <div
+                  class="flex items-start transition-all duration-300 hover:pl-4"
+                >
+                  <div
+                    class="w-12 h-12 bg-gradient-to-br from-indigo-100 to-cyan-100 rounded-xl flex items-center justify-center mr-4 transition-all duration-500 hover:scale-110"
+                  >
+                    <i class="fas fa-envelope text-indigo-600 text-xl"></i>
+                  </div>
+                  <div>
+                    <h4 class="font-bold text-lg">Email</h4>
+                    <p class="text-slate-600">qazizainulabaidin@gmail.com</p>
+                    <p class="text-slate-500 text-sm">
+                      Typically replies within 24 hours
+                    </p>
+                  </div>
+                </div>
+                <div
+                  class="flex items-start transition-all duration-300 hover:pl-4"
+                >
+                  <div
+                    class="w-12 h-12 bg-gradient-to-br from-indigo-100 to-cyan-100 rounded-xl flex items-center justify-center mr-4 transition-all duration-500 hover:scale-110"
+                  >
+                    <i class="fas fa-phone text-indigo-600 text-xl"></i>
+                  </div>
+                  <div>
+                    <h4 class="font-bold text-lg">Phone</h4>
+                    <p class="text-slate-600">+92 3078159012</p>
+                    <p class="text-slate-500 text-sm">Mon-Fri, 9am-6pm EST</p>
+                  </div>
+                </div>
+                <div
+                  class="flex items-start transition-all duration-300 hover:pl-4"
+                ></div>
+              </div>
+            </div>
+
+            <!-- Social Links -->
+            <div
+              class="bg-gradient-to-r from-indigo-50 to-cyan-50 p-8 rounded-2xl border border-indigo-100 transition-all duration-500 hover:shadow-xl"
+            >
+              <h3 class="text-2xl font-bold mb-6">Connect with me</h3>
+              <p class="text-slate-700 mb-6">
+                Follow me on social media to stay updated with my latest
+                projects and insights.
+              </p>
+              <div class="flex space-x-4">
+                <a
+                  href="https://github.com/qazi-zain-dev"
+                  target="_blank"
+                  class="social-icon w-12 h-12 bg-white rounded-full flex items-center justify-center text-slate-700 shadow-lg"
+                >
+                  <i class="fab fa-github text-xl"></i>
+                </a>
+                <a
+                  href="https://www.linkedin.com/in/qazi-zain/"
+                  target="_blank"
+                  class="social-icon w-12 h-12 bg-white rounded-full flex items-center justify-center text-slate-700 shadow-lg"
+                >
+                  <i class="fab fa-linkedin text-xl"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer
+      class="bg-gradient-to-r from-slate-900 to-slate-800 text-white py-8"
+    >
+      <div class="container mx-auto px-4">
+        <div class="flex flex-col md:flex-row justify-between items-center">
+          <div class="mb-6 md:mb-0">
+            <div class="flex items-center mb-2">
+              <div
+                class="w-8 h-8 bg-gradient-to-br from-indigo-500 to-cyan-500 rounded-lg flex items-center justify-center mr-3 animate-float"
+              >
+                <span class="text-white font-bold">AM</span>
+              </div>
+              <h3 class="text-xl font-bold">Zain Qazi</h3>
+            </div>
+            <p class="text-slate-300">Senior PHP Laravel Developer</p>
+          </div>
+          <div class="flex space-x-6">
+            <a
+              href="#home"
+              class="text-slate-300 hover:text-white transition-all duration-300 hover:scale-110"
+              >Home</a
+            >
+            <a
+              href="#about"
+              class="text-slate-300 hover:text-white transition-all duration-300 hover:scale-110"
+              >About</a
+            >
+            <a
+              href="#projects"
+              class="text-slate-300 hover:text-white transition-all duration-300 hover:scale-110"
+              >Projects</a
+            >
+            <a
+              href="#contact"
+              class="text-slate-300 hover:text-white transition-all duration-300 hover:scale-110"
+              >Contact</a
+            >
+          </div>
+        </div>
+        <div class="section-divider my-8"></div>
+        <div class="text-center text-slate-400 text-sm">
+          <p>
+            &copy; <span id="current-year"></span> Zain Qazi. All rights
+            reserved.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+
+    <script src="script.js"></script>
+  </body>
+</html>

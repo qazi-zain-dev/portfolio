@@ -113,40 +113,6 @@ if (prefersReducedMotion || !("IntersectionObserver" in window)) {
 }
 
 /* --------------------------------------------------------------
-   Skill bars animate in when scrolled into view
-   -------------------------------------------------------------- */
-function fillSkillBars(container) {
-  container.querySelectorAll(".skill-level").forEach((bar) => {
-    const level = bar.getAttribute("data-level") || "0";
-    bar.style.width = `${level}%`;
-  });
-}
-
-const skillBars = document.querySelectorAll(".skill-level");
-if (prefersReducedMotion || !("IntersectionObserver" in window)) {
-  skillBars.forEach((bar) => {
-    bar.style.width = `${bar.getAttribute("data-level") || 0}%`;
-  });
-} else {
-  skillBars.forEach((bar) => (bar.style.width = "0%"));
-
-  const skillObserver = new IntersectionObserver(
-    (entries, observer) => {
-      entries.forEach((entry) => {
-        if (!entry.isIntersecting) return;
-        fillSkillBars(entry.target);
-        observer.unobserve(entry.target);
-      });
-    },
-    { threshold: 0.4 }
-  );
-
-  document.querySelectorAll(".skill-bar").forEach((bar) => {
-    skillObserver.observe(bar);
-  });
-}
-
-/* --------------------------------------------------------------
    Header shadow on scroll + scroll progress bar
    -------------------------------------------------------------- */
 const header = document.querySelector("header");
